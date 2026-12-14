@@ -33,6 +33,8 @@ export type XcOptionItemValueType = Comparable | any;
 
 export interface XcOptionItem<V = XcOptionItemValueType> extends XcItem {
     value: V;
+    /** Optional accessible name independent of the visual option name (e.g. omit decorative symbols). */
+    ariaLabel?: Signal<string>;
     iconMaterial?: boolean;
     iconColor?: XcColor;
 }
